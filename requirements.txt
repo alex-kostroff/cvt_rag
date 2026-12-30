@@ -1,0 +1,6 @@
+pymupdf4llm
+sentence-transformers
+rank_bm25
+numpy
+openai
+tiktoken

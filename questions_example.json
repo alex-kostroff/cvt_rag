@@ -1,0 +1,16 @@
+[
+  {
+    "question": "What is the difference between Overdrive and Edge?",
+    "pages": [
+      0
+    ],
+    "answerable": true,
+    "reference": "Впишите эталонный ответ своими словами/по книге (на английском)."
+  },
+  {
+    "question": "Вопрос, ответа на который в книге нет (например, про гитарные струны)?",
+    "pages": [],
+    "answerable": false,
+    "reference": ""
+  }
+]
